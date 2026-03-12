@@ -1,13 +1,11 @@
 {
-	"name": "@llmindset/hf-mcp-server",
+	"name": "@iflow-mcp/huggingface-hf-mcp-server",
 	"version": "0.3.5",
 	"description": "Official Hugging Face MCP Server",
 	"type": "module",
 	"main": "./dist/server/streamableHttp.js",
 	"bin": {
-		"hf-mcp-server": "./dist/server/stdio.js",
-		"hf-mcp-server-http": "./dist/server/streamableHttp.js",
-		"hf-mcp-server-http-json": "./dist/server/streamableHttpJson.js"
+		"iflow-mcp-huggingface-hf-mcp-server": "./dist/server/stdio.js"
 	},
 	"files": [
 		"dist/**/*",
